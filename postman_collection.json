@@ -1,0 +1,49 @@
+{
+"info": {
+"name": "Recipes App - API",
+"schema": "https://schema.getpostman.com/json/collection/v2.1.0/collection.json"
+},
+"item": [
+{
+"name": "API Status",
+"request": {
+"method": "GET",
+"header": [],
+"url": { "raw": "http://localhost:3000/", "protocol": "http", "host": ["localhost"], "port": "3000", "path": [""] }
+}
+},
+{
+"name": "Create Recipe",
+"request": {
+"method": "POST",
+"header": [{ "key": "Content-Type", "value": "application/json" }],
+"body": {
+"mode": "raw",
+"raw": "{\n \"title\": \"Tomato Pasta\",\n \"description\": \"A quick basic pasta\",\n \"ingredients\": [{ \"name\": \"Pasta\", \"quantity\": \"200g\" }, { \"name\": \"Tomatoes\", \"quantity\": \"3\" }],\n \"steps\": [\"Boil pasta\", \"Make sauce\"],\n \"servings\": 2\n}"
+},
+"url": { "raw": "http://localhost:3000/api/recipes", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","recipes"] }
+}
+},
+{
+"name": "Get All Recipes",
+"request": { "method": "GET", "url": { "raw": "http://localhost:3000/api/recipes", "protocol": "http", "host": ["localhost"], "port": "3000", "path": ["api","recipes"] } }
+},
+{
+"name": "Get Recipe By ID",
+"request": { "method": "GET", "url": { "raw": "http://localhost:3000/api/recipes/:id", "host": ["localhost"], "port": "3000", "path": ["api","recipes", ":id"] } }
+},
+{
+"name": "Update Recipe",
+"request": {
+"method": "PUT",
+"header": [{ "key": "Content-Type", "value": "application/json" }],
+"body": { "mode": "raw", "raw": "{ \"title\": \"Updated title\" }" },
+"url": { "raw": "http://localhost:3000/api/recipes/:id", "host": ["localhost"], "port": "3000", "path": ["api","recipes", ":id"] }
+}
+},
+{
+"name": "Delete Recipe",
+"request": { "method": "DELETE", "url": { "raw": "http://localhost:3000/api/recipes/:id", "host": ["localhost"], "port": "3000", "path": ["api","recipes", ":id"] } }
+}
+]
+}
